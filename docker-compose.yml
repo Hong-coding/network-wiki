@@ -1,0 +1,7 @@
+services:
+  network-wiki:
+    build: .
+    container_name: network-wiki
+    ports:
+      - "8098:80"
+    restart: unless-stopped

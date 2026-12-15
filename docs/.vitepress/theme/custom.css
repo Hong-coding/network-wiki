@@ -1,0 +1,27 @@
+/* 통신 위키는 파란 계열 강조로 다른 위키와 구분합니다. */
+:root {
+  --vp-c-brand-1: #0b6bcb;
+  --vp-c-brand-2: #2483e2;
+  --vp-c-brand-3: #0a5aa8;
+  --vp-c-brand-soft: rgba(11, 107, 203, 0.12);
+  --vp-font-family-base: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+}
+
+.dark {
+  --vp-c-brand-1: #5aa9f5;
+  --vp-c-brand-2: #79bbf8;
+  --vp-c-brand-3: #3d95ea;
+  --vp-c-brand-soft: rgba(90, 169, 245, 0.16);
+}
+
+/* 한국어 본문 가독성: 줄간격을 조금 넓힙니다. */
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.85;
+  word-break: keep-all;
+}
+
+/* 접기(정답) 블록을 눈에 띄게 */
+.vp-doc .details {
+  border-left: 4px solid var(--vp-c-brand-1);
+}
